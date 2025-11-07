@@ -142,7 +142,7 @@
 
 <!-- HEADER -->
 <header>
-    <div class="nav-wrap">
+    <div>
         <div class="logo">Delex</div>
         <nav class="nav">
             <a href="/">HOME</a>
